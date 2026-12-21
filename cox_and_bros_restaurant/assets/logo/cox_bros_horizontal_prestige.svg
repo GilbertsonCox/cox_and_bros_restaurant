@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 260" width="1100" height="260">
+  <defs>
+    <linearGradient id="goldH" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF3C4"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#996515"/>
+    </linearGradient>
+    <linearGradient id="rubyH" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7A0C1E"/>
+      <stop offset="50%" stop-color="#B31B2E"/>
+      <stop offset="100%" stop-color="#7A0C1E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Médaillon réduit à gauche -->
+  <circle cx="130" cy="130" r="108" fill="#0B0B0E" stroke="url(#goldH)" stroke-width="5"/>
+  <circle cx="130" cy="130" r="96" fill="none" stroke="url(#goldH)" stroke-width="1.5"/>
+
+  <!-- Burger minimaliste précieux -->
+  <path d="M75 125 C75 82, 185 82, 185 125 Z" fill="url(#goldH)"/>
+  <rect x="80" y="130" width="100" height="10" rx="5" fill="#B31B2E"/>
+  <path d="M76 142 L184 142 L178 155 L160 146 L145 158 L130 146 L115 158 L100 146 L82 155 Z" fill="#FFE066"/>
+  <rect x="82" y="158" width="96" height="14" rx="7" fill="#2A120A"/>
+  <path d="M82 176 L178 176 C178 196, 164 202, 130 202 C96 202, 82 196, 82 176 Z" fill="url(#goldH)"/>
+
+  <!-- Texte -->
+  <text x="275" y="132" font-family="Georgia, serif" font-size="68" font-weight="700" letter-spacing="4" fill="#FAF3E3">
+    COX <tspan fill="url(#goldH)">&amp;</tspan> BROS
+  </text>
+  <text x="280" y="176" font-family="Georgia, serif" font-size="22" font-weight="700" letter-spacing="8" fill="url(#goldH)">
+    HAUTE GASTRONOMIE URBAINE
+  </text>
+  <text x="280" y="210" font-family="Arial, sans-serif" font-size="16" letter-spacing="4" fill="#D4AF37" opacity="0.9">
+    SAVOIR-FAIRE • PRESTIGE • EST. 2026
+  </text>
+</svg>

@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <radialGradient id="obsidianBg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#1A1A22"/>
+      <stop offset="65%" stop-color="#0D0D11"/>
+      <stop offset="100%" stop-color="#050507"/>
+    </radialGradient>
+
+    <linearGradient id="goldMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF3C4"/>
+      <stop offset="25%" stop-color="#D4AF37"/>
+      <stop offset="50%" stop-color="#F9E498"/>
+      <stop offset="75%" stop-color="#AA771C"/>
+      <stop offset="100%" stop-color="#D4AF37"/>
+    </linearGradient>
+
+    <linearGradient id="goldSoft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FCE8A6"/>
+      <stop offset="100%" stop-color="#B8860B"/>
+    </linearGradient>
+
+    <linearGradient id="rubyRibbon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4A0610"/>
+      <stop offset="20%" stop-color="#8C1122"/>
+      <stop offset="50%" stop-color="#B31B2E"/>
+      <stop offset="80%" stop-color="#8C1122"/>
+      <stop offset="100%" stop-color="#4A0610"/>
+    </linearGradient>
+
+    <linearGradient id="cheddarGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE066"/>
+      <stop offset="100%" stop-color="#E6A100"/>
+    </linearGradient>
+
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000000" flood-opacity="0.65"/>
+    </filter>
+  </defs>
+
+  <!-- Fond extérieur & anneau -->
+  <circle cx="400" cy="400" r="388" fill="#050507"/>
+  <circle cx="400" cy="400" r="374" fill="url(#obsidianBg)" stroke="url(#goldMetal)" stroke-width="6"/>
+  <circle cx="400" cy="400" r="356" fill="none" stroke="url(#goldMetal)" stroke-width="1.5" opacity="0.75"/>
+
+  <!-- Couronne de laurier (Gastronomie & Prestige) -->
+  <g stroke="url(#goldMetal)" fill="url(#goldSoft)" opacity="0.92">
+    <!-- Branche gauche -->
+    <path d="M210 520 C160 430, 170 290, 260 200" fill="none" stroke-width="3"/>
+    <ellipse cx="176" cy="450" rx="14" ry="6" transform="rotate(-35 176 450)"/>
+    <ellipse cx="168" cy="400" rx="14" ry="6" transform="rotate(-20 168 400)"/>
+    <ellipse cx="172" cy="350" rx="14" ry="6" transform="rotate(-5 172 350)"/>
+    <ellipse cx="188" cy="300" rx="14" ry="6" transform="rotate(15 188 300)"/>
+    <ellipse cx="212" cy="255" rx="14" ry="6" transform="rotate(32 212 255)"/>
+    <ellipse cx="248" cy="216" rx="14" ry="6" transform="rotate(48 248 216)"/>
+
+    <!-- Branche droite (symétrique) -->
+    <path d="M590 520 C640 430, 630 290, 540 200" fill="none" stroke-width="3"/>
+    <ellipse cx="624" cy="450" rx="14" ry="6" transform="rotate(35 624 450)"/>
+    <ellipse cx="632" cy="400" rx="14" ry="6" transform="rotate(20 632 400)"/>
+    <ellipse cx="628" cy="350" rx="14" ry="6" transform="rotate(5 628 350)"/>
+    <ellipse cx="612" cy="300" rx="14" ry="6" transform="rotate(-15 612 300)"/>
+    <ellipse cx="588" cy="255" rx="14" ry="6" transform="rotate(-32 588 255)"/>
+    <ellipse cx="552" cy="216" rx="14" ry="6" transform="rotate(-48 552 216)"/>
+  </g>
+
+  <!-- Étoile / Joyau d'excellence au sommet -->
+  <g transform="translate(400, 148)">
+    <path d="M0 -26 L7 -7 L26 0 L7 7 L0 26 L-7 7 L-26 0 L-7 -7 Z" fill="url(#goldMetal)"/>
+    <circle cx="0" cy="0" r="4" fill="#7A0C1E"/>
+  </g>
+
+  <!-- Emblème central : Burger & Frites d'Or Art-Déco -->
+  <g filter="url(#softShadow)">
+    <!-- Frites stylisées en éventail à droite (or massif) -->
+    <g fill="url(#goldSoft)" stroke="#5A3A08" stroke-width="1.2">
+      <rect x="495" y="255" width="14" height="95" rx="4" transform="rotate(14 502 302)"/>
+      <rect x="522" y="245" width="14" height="105" rx="4" transform="rotate(22 529 297)"/>
+      <rect x="550" y="265" width="14" height="95" rx="4" transform="rotate(30 557 312)"/>
+      <rect x="470" y="280" width="14" height="85" rx="4" transform="rotate(5 477 322)"/>
+    </g>
+    <!-- Écrin des frites (Rubis & Or) -->
+    <path d="M462 345 L588 365 L570 455 L480 442 Z" fill="url(#rubyRibbon)" stroke="url(#goldMetal)" stroke-width="3"/>
+    <path d="M462 345 Q525 372 588 365" fill="none" stroke="url(#goldMetal)" stroke-width="3"/>
+
+    <!-- Burger Royal (gauche/centre) -->
+    <!-- Pain supérieur doré -->
+    <path d="M205 330 C205 235, 420 235, 420 330 Z" fill="url(#goldSoft)" stroke="#6B4708" stroke-width="2"/>
+    <!-- Reflet satiné -->
+    <path d="M232 300 C250 260, 360 255, 392 295" fill="none" stroke="#FFF8DC" stroke-width="5" opacity="0.55" stroke-linecap="round"/>
+    <!-- Graines de sésame perles d'or -->
+    <g fill="#FFF5D1">
+      <ellipse cx="265" cy="285" rx="5" ry="3" transform="rotate(-20 265 285)"/>
+      <ellipse cx="305" cy="268" rx="5" ry="3" transform="rotate(-8 305 268)"/>
+      <ellipse cx="348" cy="274" rx="5" ry="3" transform="rotate(10 348 274)"/>
+      <ellipse cx="382" cy="296" rx="5" ry="3" transform="rotate(25 382 296)"/>
+      <ellipse cx="285" cy="310" rx="5" ry="3" transform="rotate(-15 285 310)"/>
+      <ellipse cx="332" cy="305" rx="5" ry="3"/>
+    </g>
+
+    <!-- Tomate rubis -->
+    <rect x="215" y="332" width="195" height="16" rx="8" fill="#B31B2E" stroke="#5A0711" stroke-width="1.5"/>
+    <!-- Cheddar fondu or -->
+    <path d="M208 348 L418 348 L404 372 L375 356 L345 378 L315 356 L285 378 L255 356 L222 374 Z" fill="url(#cheddarGold)"/>
+    <!-- Steak d'obsidienne & braise -->
+    <rect x="212" y="364" width="202" height="24" rx="12" fill="#2A120A" stroke="#5C2E16" stroke-width="2"/>
+    <!-- Salade émeraude -->
+    <path d="M206 386 Q235 402 264 386 Q293 402 322 386 Q351 402 380 386 Q402 398 422 386 L416 402 L210 402 Z" fill="#2E6F40" stroke="#1B4527" stroke-width="1.2"/>
+    <!-- Pain inférieur -->
+    <path d="M220 404 L406 404 C410 432, 386 442, 313 442 C240 442, 216 432, 220 404 Z" fill="url(#goldSoft)" stroke="#6B4708" stroke-width="2"/>
+  </g>
+
+  <!-- Ligne séparatrice ornementale -->
+  <line x1="210" y1="478" x2="590" y2="478" stroke="url(#goldMetal)" stroke-width="1.5" opacity="0.8"/>
+  <circle cx="400" cy="478" r="6" fill="url(#goldMetal)"/>
+
+  <!-- Ruban Prestige : COX & BROS -->
+  <g filter="url(#softShadow)">
+    <path d="M130 520 L175 502 L625 502 L670 520 L640 562 L160 562 Z" fill="url(#rubyRibbon)" stroke="url(#goldMetal)" stroke-width="3.5"/>
+    <text x="400" y="551" text-anchor="middle"
+          font-family="Georgia, 'Times New Roman', serif"
+          font-size="52" font-weight="700" letter-spacing="6" fill="#FAF3E3">
+      COX <tspan fill="url(#goldMetal)">&amp;</tspan> BROS
+    </text>
+  </g>
+
+  <!-- Sous-titre & Savoir-faire -->
+  <text x="400" y="612" text-anchor="middle"
+        font-family="Georgia, serif"
+        font-size="21" font-weight="700" letter-spacing="8" fill="url(#goldMetal)">
+    GASTRONOMIE URBAINE
+  </text>
+
+  <line x1="275" y1="632" x2="355" y2="632" stroke="url(#goldMetal)" stroke-width="1.2"/>
+  <text x="400" y="637" text-anchor="middle"
+        font-family="Arial, sans-serif"
+        font-size="15" font-weight="700" letter-spacing="3" fill="#FAF3E3">
+    EST. 2026
+  </text>
+  <line x1="445" y1="632" x2="525" y2="632" stroke="url(#goldMetal)" stroke-width="1.2"/>
+
+  <text x="400" y="676" text-anchor="middle"
+        font-family="Georgia, serif"
+        font-style="italic"
+        font-size="18" letter-spacing="2" fill="#D4AF37" opacity="0.95">
+    Savoir-Faire • Passion • Excellence
+  </text>
+</svg>
